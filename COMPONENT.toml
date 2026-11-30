@@ -1,0 +1,9 @@
+[component]
+name = "app-manager"
+description = "Application and desktop entry management"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+category = "desktop"
+provides = ["app-registry", "desktop-entries", "launch-tracking"]
+depends = []
+entrypoint = "sigmaos-app-manager"

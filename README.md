@@ -1,0 +1,40 @@
+# SigmaOS-app-manager
+
+Application and desktop entry management for SigmaOS.
+
+## Features
+
+- **Applications**: Register/remove by ID with name and executable
+- **Categories**: Audio, video, development, education, game, graphics, network, office, science, settings, system, utility
+- **Metadata**: Generic name, description, icon, desktop file, version, source
+- **Status Tracking**: Installed, available, upgradable, removed
+- **Launch Tracking**: Launch count and last run time
+- **Pin/Hide**: Pin to favorites, hide from menus
+- **Visibility Filter**: List visible (not hidden) apps
+- **Most Launched**: Top N most-used applications
+- **JSON Persistence**: `$XDG_STATE_HOME/sigmaos/app-manager.json`
+
+## CLI
+
+```
+sigmaos-app-manager register <id> <name> <exec>
+sigmaos-app-manager remove <id>
+sigmaos-app-manager list
+sigmaos-app-manager get <id>
+sigmaos-app-manager category <cat>
+sigmaos-app-manager pinned
+sigmaos-app-manager visible
+sigmaos-app-manager launch <id>
+sigmaos-app-manager pin <id> [true|false]
+sigmaos-app-manager hide <id> [true|false]
+sigmaos-app-manager icon-theme <theme>
+sigmaos-app-manager stats
+sigmaos-app-manager top <n>
+sigmaos-app-manager path
+```
+
+## See Also
+
+- [SigmaOS-desktop-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-manager)
+- [SigmaOS-window-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager)
+- [SigmaOS-package-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-package-manager)
