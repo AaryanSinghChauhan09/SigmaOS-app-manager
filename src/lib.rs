@@ -214,7 +214,12 @@ impl AppManager {
             }
         }
 
-        Ok(Self { apps, auto_refresh, icon_theme, state_path })
+        Ok(Self {
+            apps,
+            auto_refresh,
+            icon_theme,
+            state_path,
+        })
     }
 
     /// Persists state to disk.
@@ -264,7 +269,10 @@ impl AppManager {
 
     /// Lists applications by category.
     pub fn by_category(&self, category: &AppCategory) -> Vec<&Application> {
-        self.apps.values().filter(|a| a.categories.contains(category)).collect()
+        self.apps
+            .values()
+            .filter(|a| a.categories.contains(category))
+            .collect()
     }
 
     /// Lists pinned applications.
@@ -279,21 +287,30 @@ impl AppManager {
 
     /// Records a launch for an app.
     pub fn record_launch(&mut self, id: &str) -> Result<(), AppError> {
-        let app = self.apps.get_mut(id).ok_or_else(|| AppError::AppNotFound(id.to_string()))?;
+        let app = self
+            .apps
+            .get_mut(id)
+            .ok_or_else(|| AppError::AppNotFound(id.to_string()))?;
         app.record_launch();
         Ok(())
     }
 
     /// Pins or unpins an app.
     pub fn set_pinned(&mut self, id: &str, pinned: bool) -> Result<(), AppError> {
-        let app = self.apps.get_mut(id).ok_or_else(|| AppError::AppNotFound(id.to_string()))?;
+        let app = self
+            .apps
+            .get_mut(id)
+            .ok_or_else(|| AppError::AppNotFound(id.to_string()))?;
         app.set_pinned(pinned);
         Ok(())
     }
 
     /// Sets app visibility.
     pub fn set_hidden(&mut self, id: &str, hidden: bool) -> Result<(), AppError> {
-        let app = self.apps.get_mut(id).ok_or_else(|| AppError::AppNotFound(id.to_string()))?;
+        let app = self
+            .apps
+            .get_mut(id)
+            .ok_or_else(|| AppError::AppNotFound(id.to_string()))?;
         app.hidden = hidden;
         Ok(())
     }
@@ -326,7 +343,12 @@ mod tests {
     use tempfile::tempdir;
 
     fn app(id: &str) -> Application {
-        Application::new(id.to_string(), "Test App".to_string(), "/bin/test".to_string()).unwrap()
+        Application::new(
+            id.to_string(),
+            "Test App".to_string(),
+            "/bin/test".to_string(),
+        )
+        .unwrap()
     }
 
     #[test]

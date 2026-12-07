@@ -73,7 +73,10 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         }
         "list" => {
             for a in mgr.list() {
-                println!("{} {} [{:?}] launches={}", a.id, a.name, a.status, a.launch_count);
+                println!(
+                    "{} {} [{:?}] launches={}",
+                    a.id, a.name, a.status, a.launch_count
+                );
             }
         }
         "get" => {
