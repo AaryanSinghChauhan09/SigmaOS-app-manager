@@ -1,4 +1,4 @@
-use sigmaos_app_manager::{AppCategory, AppManager, AppStatus, AppType, Application};
+use sigmaos_app_manager::{AppCategory, AppManager, Application};
 use std::path::PathBuf;
 use std::process;
 

@@ -332,7 +332,7 @@ impl AppManager {
     /// Returns most-launched apps (top N).
     pub fn most_launched(&self, n: usize) -> Vec<&Application> {
         let mut list: Vec<_> = self.apps.values().collect();
-        list.sort_by(|a, b| b.launch_count.cmp(&a.launch_count));
+        list.sort_by_key(|a| std::cmp::Reverse(a.launch_count));
         list.into_iter().take(n).collect()
     }
 }
