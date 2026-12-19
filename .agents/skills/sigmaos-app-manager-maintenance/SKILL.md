@@ -1,6 +1,6 @@
 ---
 name: sigmaos-app-manager-maintenance
-description: Maintain SigmaOS-app-manager (system): Application and desktop entry management
+description: "Maintain SigmaOS-app-manager (system): Application and desktop entry management"
 ---
 
 # SigmaOS-app-manager Maintenance & Parity Skill
