@@ -35,6 +35,6 @@ sigmaos-app-manager path
 
 ## See Also
 
-- [SigmaOS-desktop-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop-manager)
+- [SigmaOS-desktop-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop)
 - [SigmaOS-window-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager)
 - [SigmaOS-package-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-package-manager)
