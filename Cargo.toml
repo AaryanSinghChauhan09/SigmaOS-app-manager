@@ -3,7 +3,7 @@ name = "sigmaos_app_manager"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: application and desktop entry management"
+description = "Application and desktop entry management"
 
 [lib]
 name = "sigmaos_app_manager"
