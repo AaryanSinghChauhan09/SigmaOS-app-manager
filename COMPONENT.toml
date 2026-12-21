@@ -7,3 +7,6 @@ category = "desktop"
 provides = ["app-registry", "desktop-entries", "launch-tracking"]
 depends = []
 entrypoint = "sigmaos-app-manager"
+
+[maturity]
+status = "implemented"
