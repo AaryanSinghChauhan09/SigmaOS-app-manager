@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-app-manager
 - **Description:** Application and desktop entry management
-- **Implementation:** Rust crate — 2 source file(s), ~657 LOC
+- **Implementation:** Rust — 2 source file(s), ~657 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: fix broken See-Also links to nonexistent repos (2026-12-21)
