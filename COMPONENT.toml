@@ -8,5 +8,9 @@ provides = ["app-registry", "desktop-entries", "launch-tracking"]
 depends = []
 entrypoint = "sigmaos-app-manager"
 
+[contract]
+provides = ["sigmaos-app-manager"]
+depends_on = []
+
 [maturity]
 status = "implemented"

@@ -6,7 +6,7 @@ Application and desktop entry management
 
 SigmaOS-app-manager is a SigmaOS component. **Category:** desktop
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-app-manager`
 
 **Depends on:** (none)
 
