@@ -35,6 +35,6 @@ sigmaos-app-manager path
 
 ## See Also
 
-- [SigmaOS-desktop-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop)
-- [SigmaOS-window-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager)
-- [SigmaOS-package-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-package-manager)
+- [SigmaOS-desktop](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop) — Desktop environment component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
+- [SigmaOS-window-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-window-manager) — Wayland-compatible tiling and floating window management
+- [SigmaOS-package-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-package-manager) — Package backend API with pacman and Debian-compatible APT adapters and a transaction engine.
