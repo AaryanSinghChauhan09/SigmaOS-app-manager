@@ -4,7 +4,7 @@ description = "Application and desktop entry management"
 version = "0.1.0"
 language = "rust"
 license = "GPL-3.0-or-later"
-category = "desktop"
+category = "Desktop"
 entrypoint = "sigmaos-app-manager"
 
 [contract]
