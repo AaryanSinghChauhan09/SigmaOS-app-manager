@@ -2,15 +2,15 @@
 name = "SigmaOS-app-manager"
 description = "Application and desktop entry management"
 version = "0.1.0"
+language = "rust"
 license = "GPL-3.0-or-later"
 category = "desktop"
-provides = ["app-registry", "desktop-entries", "launch-tracking"]
-depends = []
 entrypoint = "sigmaos-app-manager"
 
 [contract]
-provides = ["sigmaos-app-manager"]
+provides = ["sigmaos-app-manager", "app-registry", "desktop-entries", "launch-tracking"]
 depends_on = []
 
 [maturity]
 status = "Implemented"
+test_evidence = "component-ci workflow runs fmt/clippy/build/test"
