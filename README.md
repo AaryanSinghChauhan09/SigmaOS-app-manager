@@ -33,6 +33,11 @@ sigmaos-app-manager top <n>
 sigmaos-app-manager path
 ```
 
+## What's next
+
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS-desktop](https://github.com/AaryanSinghChauhan09/SigmaOS-desktop) — Desktop environment component for SigmaOS — currently a minimal scaffold; see STATUS.md for maturity
